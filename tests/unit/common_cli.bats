@@ -21,6 +21,7 @@ SCRIPTS=(
   install_virtualmin.sh
   install_wp_cli.sh
   install_wp.sh
+  setup_ssh_access.sh
   update_php_hosts.sh
 )
 
